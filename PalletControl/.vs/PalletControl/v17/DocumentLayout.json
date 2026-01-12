@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projects\\PalletControl\\PalletControl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|d:\\projects\\palletcontrol\\palletcontrol\\palletcontrol\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|solutionrelative:palletcontrol\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|d:\\projects\\palletcontrol\\palletcontrol\\palletcontrol\\viewmodel\\iochannelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|solutionrelative:palletcontrol\\viewmodel\\iochannelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|d:\\projects\\palletcontrol\\palletcontrol\\palletcontrol\\services\\conveyorcontrolservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|solutionrelative:palletcontrol\\services\\conveyorcontrolservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|d:\\projects\\palletcontrol\\palletcontrol\\palletcontrol\\hardware\\pci7432device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|solutionrelative:palletcontrol\\hardware\\pci7432device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|d:\\projects\\palletcontrol\\palletcontrol\\palletcontrol\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|solutionrelative:palletcontrol\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|D:\\projects\\PalletControl\\PalletControl\\palletcontrol\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|solutionrelative:palletcontrol\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|D:\\projects\\PalletControl\\PalletControl\\palletcontrol\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B92DB29C-A8AA-4367-A8A9-E14B3D83FE84}|PalletControl\\PalletControl.csproj|solutionrelative:palletcontrol\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gdkim\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\ViewModel\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "PalletControl\\ViewModel\\MainViewModel.cs",
+              "ToolTip": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\ViewModel\\MainViewModel.cs",
+              "RelativeToolTip": "PalletControl\\ViewModel\\MainViewModel.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAAAIwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T00:40:27.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IoChannelViewModel.cs",
+              "DocumentMoniker": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\ViewModel\\IoChannelViewModel.cs",
+              "RelativeDocumentMoniker": "PalletControl\\ViewModel\\IoChannelViewModel.cs",
+              "ToolTip": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\ViewModel\\IoChannelViewModel.cs",
+              "RelativeToolTip": "PalletControl\\ViewModel\\IoChannelViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T00:40:20.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConveyorControlService.cs",
+              "DocumentMoniker": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\Services\\ConveyorControlService.cs",
+              "RelativeDocumentMoniker": "PalletControl\\Services\\ConveyorControlService.cs",
+              "ToolTip": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\Services\\ConveyorControlService.cs",
+              "RelativeToolTip": "PalletControl\\Services\\ConveyorControlService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAD4v2kBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T00:40:07.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pci7432Device.cs",
+              "DocumentMoniker": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\Hardware\\Pci7432Device.cs",
+              "RelativeDocumentMoniker": "PalletControl\\Hardware\\Pci7432Device.cs",
+              "ToolTip": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\Hardware\\Pci7432Device.cs",
+              "RelativeToolTip": "PalletControl\\Hardware\\Pci7432Device.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAswDoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T00:31:58.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\App.xaml",
+              "RelativeDocumentMoniker": "PalletControl\\App.xaml",
+              "ToolTip": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\App.xaml",
+              "RelativeToolTip": "PalletControl\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T07:02:05.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\gdkim\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\gdkim\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs [\uC77D\uAE30 \uC804\uC6A9]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T07:01:42.103Z",
+              "EditorCaption": " [\uC77D\uAE30 \uC804\uC6A9]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\View\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PalletControl\\View\\MainWindow.xaml",
+              "ToolTip": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\View\\MainWindow.xaml",
+              "RelativeToolTip": "PalletControl\\View\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T07:01:32.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\View\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PalletControl\\View\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\projects\\PalletControl\\PalletControl\\PalletControl\\View\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PalletControl\\View\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T07:00:38.561Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

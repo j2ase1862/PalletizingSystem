@@ -1,0 +1,17 @@
+D:\projects\PalletControl\PalletControl\PalletControl\bin\Debug\PalletControl.exe.config
+D:\projects\PalletControl\PalletControl\PalletControl\bin\Debug\PalletControl.exe
+D:\projects\PalletControl\PalletControl\PalletControl\bin\Debug\PalletControl.pdb
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl.csproj.AssemblyReference.cache
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\View\MainWindow.g.cs
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\App.g.cs
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl_MarkupCompile.cache
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl_MarkupCompile.lref
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\View\MainWindow.baml
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl.g.resources
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl.Properties.Resources.resources
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl.csproj.GenerateResource.cache
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl.csproj.CoreCompileInputs.cache
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl.exe
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl.pdb
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\PalletControl.exe.config
+D:\projects\PalletControl\PalletControl\PalletControl\obj\Debug\GeneratedInternalTypeHelper.g.cs
